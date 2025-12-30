@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍄Mario Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="game">
+      <!-- SKY -->
+      <div class="sky">
+        <img src="img/cloud.png" alt="Cloud" class="cloud cloud-1" />
+        <img src="img/cloud.png" alt="Cloud" class="cloud cloud-2" />
+
+        <div class="title" id="title">LET'S GO !!</div>
+        <button id="start-btn">START GAME</button>
+      </div>
+      <!-- MARIO -->
+      <img src="img/mario_run1.png" alt="Mario" id="mario" />
+
+      <!-- MYSTERY BOX-->
+      <img src="img/mystery_box.png" alt="Mystery Box" id="box" />
+
+      <!-- GIFT BOX -->
+      <img src="img/gift.png" alt="Gift Box" id="gift" />
+
+      <!-- HOUSE -->
+      <img src="img/house_pixel.png" alt="House" class="house" id="house" />
+
+      <!-- GRASS -->
+      <div class="bushes">
+        <img src="img/bush.png" alt="bush" class="bush bush-1" />
+        <img src="img/bush.png" alt="bush" class="bush bush-2" />
+      </div>
+      <!-- GROUND -->
+      <div class="ground"></div>
+    </div>
+
+    <!-- AUDIO -->
+    <audio src="audio/01. Ground Theme.mp3" id="bgm" loop></audio>
+    <audio src="audio/smb_jump-small.wav" id="sfx-jump"></audio>
+    <audio src="audio/smb_coin.wav" id="sfx-collect"></audio>
+
+    <div id="fade"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
